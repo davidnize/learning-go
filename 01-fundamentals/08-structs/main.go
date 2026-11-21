@@ -20,7 +20,7 @@ func main() {
 		},
 	}
 	students["Shalom"] = student{
-		Age:       18,
+		Age:       17,
 		Math:      87,
 		Physics:   100,
 		Chemistry: 95,
