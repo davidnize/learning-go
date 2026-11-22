@@ -8,10 +8,7 @@ func main() {
 			"Math":    100,
 			"Physics": 90,
 		},
-		"Nize": {
-			"Math":    100,
-			"Physics": 85,
-		},
+
 		"Shalom": {
 			"Math":  87,
 			"Addma": 100,
