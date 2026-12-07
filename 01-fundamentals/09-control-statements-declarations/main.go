@@ -8,9 +8,9 @@ func main() {
 	for {
 		i, j = i+50, j*j
 
-		fmt.Println(i, j)
-
-		if j > i {
+		if j < i {
+			fmt.Println(i, j)
+		} else {
 			break
 		}
 	}
